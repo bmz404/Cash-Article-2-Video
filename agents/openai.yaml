@@ -1,0 +1,13 @@
+interface:
+  display_name: Cash-Article-2-Video
+  short_description: 从长文选题、定稿、配音、选色到素材确认、15 秒或 20 秒预览、完整成片与分轨交付
+  default_prompt: 用 $cash-article-to-video 拆解这篇长文，先让我选一个视频方向。
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
